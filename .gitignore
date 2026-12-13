@@ -1,0 +1,6 @@
+*.local.csv
+*.pfx
+*.pem
+*.key
+.env
+secrets*
