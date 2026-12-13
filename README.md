@@ -17,8 +17,8 @@ Tags: [Free] = Entra ID Free, [P1]/[P2] = Utilizing a trial license.
 - [x] Assign least-privilege roles and test their limits
 
 ## Phase 2: Authentication
-- [ ] Set up MFA with Microsoft Authenticator
-- [ ] Use a Temporary Access Pass
+- [x] Set up MFA with Microsoft Authenticator
+- [x] Use a Temporary Access Pass
 - [ ] Configure self-service password reset [P1]
 
 ## Phase 3: Applications

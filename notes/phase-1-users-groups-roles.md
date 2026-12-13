@@ -15,7 +15,9 @@ least-privilege roles limit what an admin can do. Essentially making sure that t
 
 ## Why groups
 Access to tools is assigned to groups instead of
-individuals, so changing someone's group changes their access in one step.
+individuals, so changing someone's group changes their access in one step. Along with this,
+when the number of people in a group increases, 
+these permissions can be handled for the group instead of per individual.
 
 ## Role test: Avery Brooks (Helpdesk Administrator)
 
