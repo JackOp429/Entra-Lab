@@ -8,13 +8,13 @@ Tags: [Free] = Entra ID Free, [P1]/[P2] = Utilizing a trial license.
 ## Phase 0: Setup
 - [x] Create Azure free account and lab tenant
 - [x] Create two break-glass (emergency access) accounts
-- [ ] Review Security Defaults
+- [x] Review Security Defaults
 
 ## Phase 1: Users, groups and roles
-- [ ] Create test users (portal and CSV bulk create)
-- [ ] Create security groups
-- [ ] Invite a guest user (B2B)
-- [ ] Assign least-privilege roles and test their limits
+- [x] Create test users (portal and CSV bulk create)
+- [x] Create security groups
+- [x] Invite a guest user (B2B)
+- [x] Assign least-privilege roles and test their limits
 
 ## Phase 2: Authentication
 - [ ] Set up MFA with Microsoft Authenticator

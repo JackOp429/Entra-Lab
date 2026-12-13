@@ -12,15 +12,14 @@ Set up a Microsoft Entra ID lab tenant and create emergency-access
 - P1/P2 features: to be tested later with a trial license
 
 ## What I did
-1. Created an Azure free account (card used for identity verification only)
+1. Created an Azure free account.
 2. Signed in to the Entra admin center and confirmed the tenant and its
-   primary domain
-3. Created two cloud-only break-glass accounts (`bg-admin1`, `bg-admin2`)
+   primary domain.
+3. Created two cloud-only break-glass accounts (`Glassbreaker1`, `Glassbreaker2`)
    on the `.onmicrosoft.com` domain
 4. Assigned both the Global Administrator role
 5. Generated long random passwords and stored them offline
-   (not in this repo)
-6. [Created a daily admin account `lab-admin`, if you did]
+   (not in this repo ofc)
 
 ## Why break-glass accounts
 If a Conditional Access policy or an MFA problem locks out every normal
@@ -34,7 +33,9 @@ admin, these accounts are the way back in. They are:
 ## Issues I ran into
 - The "Create a tenant" form required an Azure subscription and resource
   group, and the subscription didn't appear in the dropdown. A custom
-  subscription filter in the portal was hiding it. [Update with what
-  actually fixed it, or note that I used the default tenant instead.]
+  subscription filter in the portal was hiding it. The fix was, just using the default one lmao.
 
 ## Next
+- Create new users.
+- Assign roles to users.
+- Check their permissions.
