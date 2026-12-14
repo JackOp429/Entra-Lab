@@ -36,17 +36,17 @@ Rules for every ticket:
 
 **Evidence**
 
-Logged into Avery's Account
+Logged into Avery's account:
 
-![Avery's Entra](../screenshots\Avery-login.png)
+![Avery's Entra](../screenshots/Avery-login.png)
 
 Reset denied before the role change:
 
-![Reset denied](../screenshots\failed-reset.png)
+![Reset denied](../screenshots/failed-reset.png)
 
 Reset succeeded after the role change (temporary password hidden):
 
-![Reset succeeded](../screenshots\success-reset.png)
+![Reset succeeded](../screenshots/success-reset.png)
 
 Takeaways:
 Escalation is always going to be a factor, even simple options such as resetting passwords aren't available to everyone.
