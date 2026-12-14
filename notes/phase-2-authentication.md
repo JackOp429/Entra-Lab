@@ -39,15 +39,15 @@ Note: the portal shows times in UTC.
 ## Screenshots
 Temporary Access Pass policy settings
 
-![Temporary Access Pass settings](../screenshots\TAP-settings.png)
+![Temporary Access Pass settings](../screenshots/TAP-settings.png)
 
 Avery's sign-in log
 
-![TAP sign-in in the log](../screenshots\Sign-in-logs.png)
+![TAP sign-in in the log](../screenshots/Sign-in-logs.png)
 
 Avery's sign in success
 
-![TAP sign-in success](../screenshots\TAP-success.png)
+![TAP sign-in success](../screenshots/TAP-success.png)
 
 ## Things I learned
 - Narrowing Authenticator to specific groups can lock out admin accounts
